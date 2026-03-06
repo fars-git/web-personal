@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faris Akbar | Web Developer Portfolio</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary: #00f2ff;
+            --secondary: #7000ff;
+            --glass: rgba(255, 255, 255, 0.05);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #050505;
+            color: white;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        /* --- BACKGROUND PARTICLES --- */
+        #particles-js {
+            position: fixed;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            z-index: -1;
+            background: radial-gradient(circle at center, #111 0%, #000 100%);
+        }
+
+        /* --- LAYOUT SECTIONS --- */
+        section {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .glass-card {
+            background: var(--glass);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 30px;
+            padding: 40px;
+            width: 100%;
+            max-width: 700px;
+            text-align: center;
+            transition: 0.5s ease;
+        }
+
+        .glass-card:hover {
+            border: 1px solid var(--primary);
+            box-shadow: 0 0 30px rgba(0, 242, 255, 0.1);
+        }
+
+        /* --- TYPOGRAPHY --- */
+        .title-top {
+            font-family: 'Orbitron', sans-serif;
+            font-size: clamp(1rem, 4vw, 1.8rem);
+            letter-spacing: 8px;
+            background: linear-gradient(to right, #fff, var(--primary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 10px;
+        }
+
+        .dev-text {
+            color: var(--primary);
+            font-size: 0.8rem;
+            letter-spacing: 3px;
+            font-weight: 300;
+            margin-bottom: 25px;
+            display: block;
+        }
+
+        /* --- PROFILE IMAGE (NO BORDER) --- */
+        .profile-img {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: none; /* Tanpa Bingkai */
+            box-shadow: 0 10px 40px rgba(0,0,0,0.8);
+            transition: 0.5s;
+            margin-bottom: 20px;
+        }
+
+        .profile-img:hover { transform: scale(1.05); }
+
+        /* --- SOCIAL ICONS GAHAR --- */
+        .social-container { display: flex; justify-content: center; gap: 20px; margin: 25px 0; }
+        
+        .social-box {
+            position: relative; width: 55px; height: 55px;
+            display: flex; justify-content: center; align-items: center;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 12px; color: white; font-size: 1.5rem;
+            text-decoration: none; transition: 0.4s;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .ig:hover { background: #d6249f; box-shadow: 0 0 20px #d6249f; transform: translateY(-5px); }
+        .spotify:hover { background: #1DB954; box-shadow: 0 0 20px #1DB954; transform: translateY(-5px); }
+        .email:hover { background: #ea4335; box-shadow: 0 0 20px #ea4335; transform: translateY(-5px); }
+
+        /* --- LISTS --- */
+        .list-item {
+            background: rgba(255,255,255,0.03);
+            margin: 10px 0; padding: 15px;
+            border-radius: 15px; text-align: left;
+            display: flex; align-items: center; gap: 15px;
+            transition: 0.3s; border-left: 3px solid transparent;
+        }
+
+        .list-item:hover {
+            background: rgba(0, 242, 255, 0.05);
+            border-left: 3px solid var(--primary);
+            transform: translateX(10px);
+        }
+
+        /* --- FORM --- */
+        input, textarea {
+            width: 100%; background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.1);
+            padding: 15px; border-radius: 12px; color: white;
+            margin-bottom: 15px; outline: none;
+        }
+
+        .btn-send {
+            width: 100%; padding: 15px; border-radius: 12px;
+            border: none; background: var(--primary);
+            color: black; font-weight: bold; font-family: 'Orbitron';
+            cursor: pointer; transition: 0.4s;
+        }
+
+        .btn-send:hover { box-shadow: 0 0 25px var(--primary); transform: scale(1.02); }
+
+    </style>
+</head>
+<body>
+
+    <div id="particles-js"></div>
+
+    <section id="home">
+        <div class="glass-card animate__animated animate__fadeInDown">
+            <h1 class="title-top">FARIS PROFILE</h1>
+            <span class="dev-text">WEB DEVELOPER • STUDENT • TECH ENTHUSIAST</span>
+            
+            <img src="https://via.placeholder.com/160" alt="Faris Akbar" class="profile-img">
+            
+            <h2 style="font-family: 'Orbitron'; font-size: 2rem; color: white;">Faris Akbar</h2>
+            <p style="opacity: 0.7; margin: 5px 0;">Banda Aceh, 24 Oktober 2009 | 15 Tahun</p>
+            <p style="font-weight: 600;">🏫 SMAN Modal Bangsa Aceh Besar</p>
+
+            <div class="social-container">
+                <a href="https://instagram.com/faris__akbr" target="_blank" class="social-box ig"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-box spotify"><i class="fab fa-spotify"></i></a>
+                <a href="mailto:farisakbar599@gmail.com" class="social-box email"><i class="fas fa-envelope"></i></a>
+            </div>
+
+            <p style="font-size: 0.9rem;">🏸 Badminton | 🏀 Basketball</p>
+        </div>
+    </section>
+
+    <section id="education">
+        <div class="glass-card animate__animated animate__fadeInUp">
+            <h2 class="title-top" style="font-size: 1.5rem;">EDUCATION</h2>
+            <div class="list-item">🏛️ TK AL AL AZHAR CAIRO BNA</div>
+            <div class="list-item">🏛️ SD AL AL AZHAR CAIRO BNA</div>
+            <div class="list-item">🏛️ SMP AL AL AZHAR CAIRO BNA</div>
+            <div class="list-item">🏛️ SMA MODAL BANGSA ACEH BESAR</div>
+        </div>
+    </section>
+
+    <section id="awards">
+        <div class="glass-card">
+            <h2 class="title-top" style="font-size: 1.5rem;">ACHIEVEMENTS</h2>
+            <div class="list-item">🏆 Juara Harapan 3 LCCM Prov. Aceh</div>
+            <div class="list-item">⚜️ Juara 3 LT3 Pramuka Banda Aceh</div>
+            <div class="list-item">🏀 Juara 3 Basket Budi Darma</div>
+            <div class="list-item">🥉 Medali Perunggu Matematika Kosmik POSI</div>
+            <div class="list-item">🥇 Juara 1 Basket Holiday Cup</div>
+        </div>
+    </section>
+
+    <section id="message">
+        <div class="glass-card">
+            <h2 class="title-top" style="font-size: 1.5rem;">MESSAGE ME</h2>
+            <form>
+                <input type="text" placeholder="Your Name">
+                <textarea rows="4" placeholder="Type your message..."></textarea>
+                <button type="button" class="btn-send">SEND TO FARIS 🚀</button>
+            </form>
+            <div style="margin-top: 20px; font-size: 0.8rem; opacity: 0.5;">
+                farasakbar599@gmail.com | Spotify: frss
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script>
+        particlesJS("particles-js", {
+            "particles": {
+                "number": { "value": 80 },
+                "color": { "value": "#00f2ff" },
+                "shape": { "type": "circle" },
+                "opacity": { "value": 0.3 },
+                "size": { "value": 2 },
+                "line_linked": { "enable": true, "distance": 150, "color": "#00f2ff", "opacity": 0.2, "width": 1 },
+                "move": { "enable": true, "speed": 1.5 }
+            },
+            "interactivity": {
+                "events": { "onhover": { "enable": true, "mode": "grab" } }
+            }
+        });
+    </script>
+</body>
+</html>
